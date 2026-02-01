@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TradeX – Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">TradeX</div>
+    <nav>
+      <a class="active">Dashboard</a>
+      <a>Markets</a>
+      <a>Portfolio</a>
+      <a>Orders</a>
+      <a>Wallet</a>
+      <a>Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Header -->
+    <header class="header">
+      <div>
+        <h1>Dashboard</h1>
+        <p>Welcome back, trader</p>
+      </div>
+      <div class="balance">
+        <span>Account Balance</span>
+        <strong>$24,580.45</strong>
+      </div>
+    </header>
+
+    <!-- Overview Cards -->
+    <section class="overview">
+      <div class="stat">
+        <span>Total Equity</span>
+        <h2>$32,140</h2>
+        <small class="up">▲ 4.3%</small>
+      </div>
+      <div class="stat">
+        <span>Today's P/L</span>
+        <h2>$1,240</h2>
+        <small class="up">▲ 1.8%</small>
+      </div>
+      <div class="stat">
+        <span>Open Positions</span>
+        <h2>5</h2>
+        <small>Active trades</small>
+      </div>
+    </section>
+
+    <!-- Grid -->
+    <section class="grid">
+
+      <!-- Markets -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Market Overview</h3>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Price</th>
+              <th>24h</th>
+              <th>Volume</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>BTC / USD</td>
+              <td>$42,120</td>
+              <td class="up">+2.1%</td>
+              <td>$28B</td>
+            </tr>
+            <tr>
+              <td>ETH / USD</td>
+              <td>$2,310</td>
+              <td class="down">-0.6%</td>
+              <td>$14B</td>
+            </tr>
+            <tr>
+              <td>AAPL</td>
+              <td>$187.42</td>
+              <td class="up">+0.9%</td>
+              <td>$6B</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Watchlist -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Watchlist</h3>
+        </div>
+        <ul class="watchlist">
+          <li>
+            <span>TSLA</span>
+            <span class="down">-1.2%</span>
+          </li>
+          <li>
+            <span>NVDA</span>
+            <span class="up">+3.4%</span>
+          </li>
+          <li>
+            <span>EUR/USD</span>
+            <span class="up">+0.4%</span>
+          </li>
+        </ul>
+      </div>
+
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
